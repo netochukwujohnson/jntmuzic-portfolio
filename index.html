@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JNT MUZIC | Creative Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #101010;
+    color: #f5f5f5;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+header {
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #292929;
+}
+
+.logo {
+    color: #d6ad55;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+.hero {
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.gold {
+    color: #d6ad55;
+}
+
+.hero p {
+    color: #bdbdbd;
+    max-width: 600px;
+    margin: auto;
+}
+
+section {
+    padding: 65px 8%;
+}
+
+.section-title {
+    color: #d6ad55;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.about p {
+    max-width: 750px;
+    color: #c5c5c5;
+}
+
+.work-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.work-card {
+    background: #1c1c1c;
+    padding: 25px;
+    border: 1px solid #333;
+    border-radius: 10px;
+}
+
+.work-card h3 {
+    color: #d6ad55;
+    margin-bottom: 10px;
+}
+
+.work-card p {
+    color: #bdbdbd;
+    font-size: 14px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills span {
+    background: #252525;
+    border: 1px solid #d6ad55;
+    padding: 9px 17px;
+    border-radius: 20px;
+}
+
+.contact p {
+    margin-bottom: 10px;
+}
+
+.contact a {
+    color: #d6ad55;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #333;
+    color: #888;
+    font-size: 13px;
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">JNT MUZIC</div>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>Creativity Meets <span class="gold">Technology.</span></h1>
+    <p>
+        Welcome to JNT MUZIC, the creative portfolio of
+        Chigozorim Netochukwu Johnson.
+        Exploring music, graphic design, video editing and technology.
+    </p>
+</div>
+
+<section class="about" id="about">
+    <h2 class="section-title">About Me</h2>
+    <p>
+        I am Chigozorim Netochukwu Johnson, a Computer Science student
+        at Nnamdi Azikiwe University and a creative professional
+        interested in digital design, multimedia production and technology.
+        I enjoy transforming ideas into engaging digital experiences.
+    </p>
+</section>
+
+<section id="work">
+    <h2 class="section-title">My Creative Work</h2>
+
+    <div class="work-grid">
+        <div class="work-card">
+            <h3>Graphic Design</h3>
+            <p>
+                Promotional graphics, event flyers and creative
+                visual communication using Canva.
+            </p>
+        </div>
+
+        <div class="work-card">
+            <h3>Video Editing</h3>
+            <p>
+                School projects, promotional videos and
+                engaging video content using CapCut.
+            </p>
+        </div>
+
+        <div class="work-card">
+            <h3>Music & Audio</h3>
+            <p>
+                Music production, vocal recording and
+                audio editing using Cakewalk.
+            </p>
+        </div>
+
+        <div class="work-card">
+            <h3>Technology</h3>
+            <p>
+                Computer operations, Microsoft Office
+                and beginner web development.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">My Skills & Tools</h2>
+
+    <div class="skills">
+        <span>Canva</span>
+        <span>CapCut</span>
+        <span>Cakewalk</span>
+        <span>Microsoft Office</span>
+        <span>Computer Operations</span>
+        <span>Music Production</span>
+        <span>Graphic Design</span>
+        <span>Video Editing</span>
+        <span>HTML & CSS</span>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2 class="section-title">Let's Connect</h2>
+    <p>Email: <a href="mailto:netochukwujohnson@gmail.com">netochukwujohnson@gmail.com</a></p>
+    <p>Phone: +234 906 118 5134</p>
+    <p>Brand: JNT MUZIC</p>
+</section>
+
+<footer>
+    © 2026 JNT MUZIC. All Rights Reserved.
+</footer>
+
+</body>
+</html>
